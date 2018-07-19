@@ -15,15 +15,15 @@ scripts/
 ```
 
 Here scripts will be loaded in this order: 
-* awesome.clj 
-* dir1/script1.clj 
-* dir2/script2.clj 
-* script3.clj`
+* `awesome.clj`
+* `dir1/script1.clj`
+* `dir2/script2.clj`
+* `script3.clj`
 
 To make sorting easier, you can use number prefixes for each script, for example: 
-* 10_script.clj 
-* 20_script.clj
-* 30_items.clj
+* `10_script.clj` 
+* `20_script.clj`
+* `30_items.clj`
 
 Why 10 and 20 but not 1 and 2? Now, if you want to add script that needs to be executed *after* `10_script.clj` but *before* `20_script.clj`, you can just create `15_script.clj` and you're done!
 
